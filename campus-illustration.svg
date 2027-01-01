@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" role="img" aria-label="Illustration of a modern university and digital learning campus">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7f2f1"/><stop offset="1" stop-color="#fef5db"/></linearGradient>
+<linearGradient id="building" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dcebf1"/></linearGradient>
+<linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16a597"/><stop offset="1" stop-color="#126274"/></linearGradient>
+<filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-opacity=".13"/></filter>
+</defs>
+<rect width="700" height="540" rx="26" fill="url(#bg)"/>
+<circle cx="560" cy="92" r="93" fill="#c4e9e8" opacity=".65"/>
+<circle cx="104" cy="105" r="65" fill="#ebdcba" opacity=".65"/>
+<path d="M0 379 Q171 332 339 373 T700 348 V540 H0Z" fill="#aad8ca"/>
+<path d="M0 429 Q190 391 352 427 T700 410 V540 H0Z" fill="#8cc5b3"/>
+<g filter="url(#s)">
+<path d="M175 205 L350 117 527 205Z" fill="#0c556a"/>
+<path d="M196 207 H505 V387 H196Z" fill="url(#building)" stroke="#c3d5db" stroke-width="3"/>
+<path d="M328 302 H375 V387 H328Z" fill="#0f5565"/>
+<path d="M321 298 H382 V387 H321Z" fill="none" stroke="#8dbdbd" stroke-width="3"/>
+<path d="M208 242 H495" stroke="#8cb3be" stroke-width="10"/>
+<rect x="237" y="259" width="46" height="63" rx="4" fill="#aed9d9" stroke="#6eacb5" stroke-width="3"/>
+<rect x="416" y="259" width="46" height="63" rx="4" fill="#aed9d9" stroke="#6eacb5" stroke-width="3"/>
+<path d="M260 259 V322 M439 259 V322" stroke="#6eacb5" stroke-width="3"/>
+<rect x="303" y="205" width="97" height="33" rx="5" fill="#e3b960"/>
+<text x="352" y="226" font-size="18" font-family="Arial" font-weight="900" fill="#123647" text-anchor="middle">ALPHA</text>
+</g>
+<g fill="url(#leaf)"><path d="M130 425 q-40 -74 10 -118 q60 31 18 118Z"/><path d="M142 425 q-20 -88 37 -105 q38 48 -20 105Z"/><path d="M572 424 q-31 -77 24 -123 q52 48 -5 123Z"/><path d="M594 425 q-5 -88 45 -86 q18 49 -27 86Z"/></g>
+<path d="M140 419 v45 M588 416 v47" stroke="#235f55" stroke-width="12" stroke-linecap="round"/>
+<g transform="translate(50,340)"><ellipse cx="95" cy="147" rx="85" ry="11" fill="#226b5e" opacity=".19"/><circle cx="83" cy="42" r="23" fill="#a66d4d"/><path d="M64 29 q22 -30 43 -3 l-3 10 q-25 -9 -41 8Z" fill="#233847"/><path d="M46 77 q40 -23 74 1 l14 61 H36Z" fill="#f1c56a"/><rect x="76" y="98" width="78" height="42" rx="6" fill="#153c51"/><path d="M76 140 h83" stroke="#315b70" stroke-width="7" stroke-linecap="round"/></g>
+<g transform="translate(490,354)"><ellipse cx="85" cy="130" rx="75" ry="10" fill="#226b5e" opacity=".17"/><circle cx="75" cy="25" r="21" fill="#7b4c36"/><path d="M54 23 q4 -43 43 -12 l3 19 q-26 -16 -45 6Z" fill="#153447"/><path d="M47 59 q27 -18 57 1 l17 70 H28Z" fill="#0e8a84"/><path d="M48 87 h86 l10 52 H35Z" fill="#f3fafb" stroke="#9dbcc6" stroke-width="2"/><path d="M41 139 h108" stroke="#829fab" stroke-width="8" stroke-linecap="round"/></g>
+<g fill="#fff" stroke="#b4d5da" stroke-width="2"><rect x="30" y="59" rx="13" width="137" height="56"/><rect x="529" y="140" rx="13" width="148" height="55"/></g>
+<g font-family="Arial" fill="#24566b"><text x="45" y="81" font-weight="bold" font-size="14">Cloud Campus</text><text x="45" y="100" font-size="11">Learn · Build · Share</text><text x="546" y="164" font-size="13" font-weight="bold">Learning online</text><text x="546" y="181" font-size="11">From anywhere</text></g>
+</svg>

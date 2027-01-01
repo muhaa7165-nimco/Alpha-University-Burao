@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Try a browser-only contact form in the Alpha University Burao cloud lab website." name="description"/>
+<meta content="#102c42" name="theme-color"/>
+<title>Student Tools | Alpha University Burao — Digital Campus V2</title>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/style.css" rel="stylesheet"/>
+<script defer="" src="assets/app.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main">
+   Skip to main content
+  </a>
+<div class="topline">
+<div class="container">
+<span>ALPHA UNIVERSITY BURAO • DIGITAL CAMPUS V2</span>
+<span>
+     ACADEMIC DEMONSTRATION · NOT THE OFFICIAL ADMISSIONS SYSTEM
+    </span>
+</div>
+</div>
+<div class="navwrap">
+<nav aria-label="Main navigation" class="navbar container">
+<a class="brand" href="index.html">
+<span class="mark">
+      AU
+     </span>
+<span>
+<strong>
+       ALPHA UNIVERSITY
+      </strong>
+<small>
+       Burao · Somaliland
+      </small>
+</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" id="menu-toggle">
+     ☰
+    </button>
+<div class="links" id="nav-links">
+<a href="index.html">
+      Home
+     </a>
+<a href="about.html">
+      About
+     </a>
+<a href="academics.html">
+      Academics
+     </a>
+<a href="admissions.html">
+      Admissions
+     </a>
+<a href="student-portal.html">
+      Student Portal
+     </a>
+<a href="cloud-lab.html">
+      Cloud Lab
+     </a>
+<a href="contact.html">
+      Contact
+     </a>
+<a aria-current="page" class="active" href="student-tools.html">Student Tools</a><a class="btn sm" href="admissions.html">
+      Apply · Demo ↗
+     </a>
+</div>
+<button aria-label="Toggle color theme" class="theme-toggle" id="theme-toggle" type="button">◐</button></nav>
+</div>
+<div class="disclaimer">
+<div class="container"><strong>CLASSROOM DEMO</strong>   Not an official university website. Use fictional data only.</div>
+</div>
+<main id="main"><section class="pagehero"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / Student Tools</div><span class="pill invert">Final project studio</span><h1>Plan, practice and present.</h1><p class="lead">Interactive budget, study planner, cloud quiz and defense checklist. Fictional data only.</p></div></section>
+<section class="section"><div class="container split"><div><div class="eyebrow">STUDENT SUCCESS LAB</div><h2>Turn your ideas into a plan.</h2><p>Experiment with inputs, see immediate results and learn to explain your own final project.</p></div><figure class="feature-photo"><img alt="Concept illustration of students building technology projects" loading="lazy" src="assets/images/team.jpg"/><figcaption>Concept illustration • classroom project</figcaption></figure></div></section>
+<section class="section tint"><div class="container"><div class="section-head"><div><div class="eyebrow">INTERACTIVE LAB 01</div><h2>Semester budget simulator</h2><p>All amounts are hypothetical USD values, not university fees.</p></div></div><div class="layout-split"><form class="form-panel" id="budget-form"><div class="form-grid"><div class="field"><label for="tuition">Example tuition (USD)</label><input id="tuition" max="100000" min="0" name="tuition" required="" step="1" type="number" value="250"/></div><div class="field"><label for="transport">Transport / month (USD)</label><input id="transport" max="100000" min="0" name="transport" required="" step="1" type="number" value="20"/></div><div class="field"><label for="internet">Internet / month (USD)</label><input id="internet" max="100000" min="0" name="internet" required="" step="1" type="number" value="15"/></div><div class="field"><label for="materials">Materials (USD)</label><input id="materials" max="100000" min="0" name="materials" required="" step="1" type="number" value="40"/></div><div class="field"><label for="months">Semester months</label><input id="months" max="12" min="1" name="months" required="" step="1" type="number" value="4"/></div><div class="field"><label for="scholarship">Hypothetical tuition discount (%)</label><input id="scholarship" max="100" min="0" name="scholarship" required="" step="1" type="number" value="10"/></div></div><button class="btn mt">Calculate budget</button></form><div class="card card-pad"><h3>Estimated total</h3><div class="big-number" id="budget-total">—</div><div id="budget-chart"></div><p class="small">Tuition after discount + monthly expenses × months + materials.</p></div></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><div><div class="eyebrow">INTERACTIVE LAB 02</div><h2>Weekly study planner</h2></div></div><div class="layout-split"><form class="form-panel" id="study-form"><div class="form-grid"><div class="field"><label for="courses">Number of courses</label><input id="courses" max="15" min="1" name="courses" required="" step="1" type="number" value="5"/></div><div class="field"><label for="weekly-hours">Hours per week</label><input id="weekly-hours" max="100" min="1" name="weekly-hours" required="" step="1" type="number" value="18"/></div><div class="field"><label for="study-days">Study days per week</label><input id="study-days" max="7" min="1" name="study-days" required="" step="1" type="number" value="6"/></div><div class="field"><label for="project-share">Final project time (%)</label><input id="project-share" max="100" min="0" name="project-share" required="" step="1" type="number" value="30"/></div></div><button class="btn mt">Generate study plan</button></form><div class="card card-pad"><h3>Your study allocation</h3><div id="study-summary" role="status"></div><div id="study-chart"></div></div></div></div></section>
+<section class="section tint"><div class="container"><div class="section-head"><div><div class="eyebrow">INTERACTIVE LAB 03</div><h2>Cloud knowledge challenge</h2><p>Choose one answer per question.</p></div></div><form class="form-panel" id="quiz-form"><fieldset><legend>1. Which file normally opens the homepage?</legend><label class="checkline"><input name="q0" required="" type="radio" value="0"/> index.html</label><label class="checkline"><input name="q0" required="" type="radio" value="1"/> style.css</label><label class="checkline"><input name="q0" required="" type="radio" value="2"/> app.js</label></fieldset><fieldset><legend>2. What does CSS control?</legend><label class="checkline"><input name="q1" required="" type="radio" value="0"/> Database</label><label class="checkline"><input name="q1" required="" type="radio" value="1"/> Visual design</label><label class="checkline"><input name="q1" required="" type="radio" value="2"/> Cloud bill</label></fieldset><fieldset><legend>3. Where does this site calculate grades?</legend><label class="checkline"><input name="q2" required="" type="radio" value="0"/> Netlify database</label><label class="checkline"><input name="q2" required="" type="radio" value="1"/> Visitor browser</label><label class="checkline"><input name="q2" required="" type="radio" value="2"/> Email server</label></fieldset><fieldset><legend>4. Which service hosts this static site?</legend><label class="checkline"><input name="q3" required="" type="radio" value="0"/> Notepad++</label><label class="checkline"><input name="q3" required="" type="radio" value="1"/> File Explorer</label><label class="checkline"><input name="q3" required="" type="radio" value="2"/> Netlify</label></fieldset><fieldset><legend>5. What should never be published in JavaScript?</legend><label class="checkline"><input name="q4" required="" type="radio" value="0"/> Headings</label><label class="checkline"><input name="q4" required="" type="radio" value="1"/> API secrets</label><label class="checkline"><input name="q4" required="" type="radio" value="2"/> Button labels</label></fieldset><button class="btn mt">Check answers</button><div class="notice mt" id="quiz-result" role="status">Select all five answers.</div></form></div></section>
+<section class="section"><div class="container split"><div><div class="eyebrow">FINAL PROJECT DEFENSE</div><h2>Are you ready to present?</h2><p>Check each task when completed. Progress is stored only in this browser when storage is available.</p><div id="defense-checks"><label class="checkline"><input type="checkbox" value="0"/> Define the problem and intended users</label><label class="checkline"><input type="checkbox" value="1"/> Organize HTML, CSS and JavaScript</label><label class="checkline"><input type="checkbox" value="2"/> Test valid and invalid input</label><label class="checkline"><input type="checkbox" value="3"/> Test on a phone and desktop</label><label class="checkline"><input type="checkbox" value="4"/> Deploy and verify a public URL</label><label class="checkline"><input type="checkbox" value="5"/> Explain browser vs cloud processing</label><label class="checkline"><input type="checkbox" value="6"/> Prepare screenshots and source ZIP</label></div><progress id="defense-progress" max="7" value="0"></progress><p id="defense-label" role="status">0 / 7 complete</p></div><figure class="feature-photo"><img alt="Concept illustration of a technology project presentation" loading="lazy" src="assets/images/campus.jpg"/><figcaption>Concept illustration • classroom project</figcaption></figure></div></section></main>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="brand" style="margin-bottom:19px">
+<span class="mark">
+        AU
+       </span>
+<span>
+<strong>
+         ALPHA UNIVERSITY
+        </strong>
+<small>
+         Burao · Somaliland
+        </small>
+</span>
+</div>
+<p>
+       A practical educational website demonstrating how students can create, publish, and interact with a multi-page academic website using free cloud hosting.
+      </p>
+<span class="tag" style="background:#204e5d;color:#d9f5f2">
+       Student-built demonstration
+      </span>
+</div>
+<div>
+<h4>
+       Explore
+      </h4>
+<a href="about.html">
+       About the project
+      </a>
+<a href="academics.html">
+       Academic programs
+      </a>
+<a href="admissions.html">
+       Admissions practice
+      </a>
+<a href="contact.html">
+       Contact demonstration
+      </a>
+</div>
+<div>
+<h4>
+       Practical Labs
+      </h4>
+<a href="student-portal.html">
+       Grade calculator
+      </a>
+<a href="cloud-lab.html">
+       Cloud lab simulator
+      </a>
+<a href="cloud-lab.html#storage">
+       Browser storage practice
+      </a>
+<a href="https://www.netlify.com/" rel="noopener noreferrer" target="_blank">
+       Netlify hosting ↗
+      </a>
+</div>
+<div>
+<h4>
+       Learning resources
+      </h4>
+<p>
+       Semester 8 · Cloud Computing
+       <br/>
+       Chapter 4 · Hosting a Simple Website in the Cloud
+      </p>
+<p>
+       For authentic university updates, consult the institution directly rather than using this demonstration.
+      </p>
+</div>
+</div>
+<div class="foot-bottom">
+<span>
+      ©
+      <span data-year="">
+</span>
+      Alpha University Burao · Academic classroom demo. Not an official university website.
+     </span>
+<span>HTML + CSS + JavaScript · Ready for Netlify</span>
+</div>
+</div>
+</footer>
+</body>
+</html>

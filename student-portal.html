@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Calculate sample student marks and export CSV in an interactive academic cloud lab." name="description"/>
+<meta content="#102c42" name="theme-color"/>
+<title>
+   Student Portal | Alpha University Burao — Cloud Lab Demo
+  </title>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/style.css" rel="stylesheet"/>
+<script defer="" src="assets/app.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main">
+   Skip to main content
+  </a>
+<div class="topline">
+<div class="container">
+<span>ALPHA UNIVERSITY BURAO • DIGITAL CAMPUS V2</span>
+<span>
+     ACADEMIC DEMONSTRATION · NOT THE OFFICIAL ADMISSIONS SYSTEM
+    </span>
+</div>
+</div>
+<div class="navwrap">
+<nav aria-label="Main navigation" class="navbar container">
+<a class="brand" href="index.html">
+<span class="mark">
+      AU
+     </span>
+<span>
+<strong>
+       ALPHA UNIVERSITY
+      </strong>
+<small>
+       Burao · Somaliland
+      </small>
+</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" id="menu-toggle">
+     ☰
+    </button>
+<div class="links" id="nav-links">
+<a href="index.html">
+      Home
+     </a>
+<a href="about.html">
+      About
+     </a>
+<a href="academics.html">
+      Academics
+     </a>
+<a href="admissions.html">
+      Admissions
+     </a>
+<a aria-current="page" class="active" href="student-portal.html">
+      Student Portal
+     </a>
+<a href="cloud-lab.html">
+      Cloud Lab
+     </a>
+<a href="contact.html">
+      Contact
+     </a>
+<a href="student-tools.html">Student Tools</a><a class="btn sm" href="admissions.html">
+      Apply · Demo ↗
+     </a>
+</div>
+<button aria-label="Toggle color theme" class="theme-toggle" id="theme-toggle" type="button">◐</button></nav>
+</div>
+<div class="disclaimer">
+<div class="container"><strong>CLASSROOM DEMO</strong>   Not an official university website. Use fictional data only.</div>
+</div>
+<main id="main">
+<section class="pagehero">
+<div class="container">
+<div class="breadcrumb">
+<a href="index.html">
+       Home
+      </a>
+      / Student Portal
+     </div>
+<span class="pill invert">
+      Student Portal
+     </span>
+<h1>
+      Your progress, made visible.
+     </h1>
+<p class="lead">
+      Practice a student results portal: enter fictional course marks and credits, calculate your average, and export a sample report from the browser.
+     </p>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="notice warn mb">
+<strong>
+       Teaching calculator only:
+      </strong>
+      The GPA mapping and letter grades here are illustrative, not Alpha University Burao policy. Do not use actual identifiable student records.
+     </div>
+<div class="layout-split">
+<div>
+<div class="eyebrow">
+        SEMESTER RESULTS LAB
+       </div>
+<h2>
+        Interactive grade calculator
+       </h2>
+<p class="lead">
+        This is a practical input → calculation → output project built entirely with JavaScript.
+       </p>
+<div class="calculator mt">
+<div class="eyebrow">
+         Step 1 — Enter your sample courses
+        </div>
+<div class="form-grid"><div class="field"><label for="student-alias">Fictional student alias</label><input id="student-alias" maxlength="40" value="Demo Student"/></div><div class="field"><label for="semester">Example semester</label><select id="semester" name="semester" required=""><option>Semester 8</option><option>Semester 7</option><option>Semester 6</option><option>Semester 5</option></select></div></div><div id="grade-rows">
+</div>
+<button class="btn ghost sm mt" id="add-grade" type="button">
+         + Add another course
+        </button>
+<div class="actions">
+<button class="btn" id="calculate-grade" type="button">
+          Calculate results →
+         </button>
+<button class="btn ghost" id="reset-grades" type="button">
+          Reset
+         </button>
+</div>
+<p aria-live="polite" class="small" id="grade-message">
+         Try editing any mark before calculating.
+        </p>
+</div>
+</div>
+<div>
+<div class="eyebrow">
+        OUTPUT DASHBOARD
+       </div>
+<h2>
+        Live academic results
+       </h2>
+<div class="resultgrid">
+<div class="metric">
+<strong id="avg-mark">
+          —
+         </strong>
+<span>
+          Weighted average
+         </span>
+</div>
+<div class="metric">
+<strong id="grade-letter">
+          —
+         </strong>
+<span>
+          Example letter
+         </span>
+</div>
+<div class="metric">
+<strong id="grade-gpa">
+          —
+         </strong>
+<span>
+          Example GPA / 4
+         </span>
+</div>
+</div>
+<div class="card card-pad">
+<h3>
+         Course-by-course result
+        </h3>
+<p class="small">
+         Your calculations appear here after clicking Calculate.
+        </p>
+<div style="overflow:auto">
+<table class="output-table">
+<thead>
+<tr>
+<th>
+             Course
+            </th>
+<th>
+             Marks
+            </th>
+<th>
+             Credits
+            </th>
+</tr>
+</thead>
+<tbody id="grade-detail">
+</tbody>
+</table>
+</div><div class="chart-area"><h3>Course performance</h3><div aria-live="polite" id="grade-chart"></div><p class="small">Bars animate after calculation. Scale: 0–100.</p></div>
+<div class="notice mt" id="grade-insight">Calculate results to see highest and lowest marks.</div><button class="btn sm mt" disabled="" id="grade-export" type="button">
+         ↓ Download CSV report
+        </button><button class="btn ghost sm mt" id="print-report" type="button">Print results</button>
+</div>
+<div class="notice mt">
+<strong>
+         Formula:
+        </strong>
+        Weighted average = Sum(Mark × Credit Hours) / Sum(Credit Hours). The example GPA uses a simplified teaching scale.
+       </div>
+</div>
+</div>
+</div>
+</section>
+<section class="section tint">
+<div class="container">
+<div class="section-head">
+<div>
+<div class="eyebrow">
+        WHAT YOU PRACTICED
+       </div>
+<h2>
+        From student input to digital output.
+       </h2>
+</div>
+</div>
+<div class="grid cols-3">
+<div class="card card-pad">
+<div class="icon-tile">
+        ⌨️
+       </div>
+<h3>
+        Input and validation
+       </h3>
+<p>
+        Read form values, validate scores and reject invalid entries.
+       </p>
+</div>
+<div class="card card-pad">
+<div class="icon-tile">
+        🧮
+       </div>
+<h3>
+        Data processing
+       </h3>
+<p>
+        Calculate weighted results in JavaScript without a backend.
+       </p>
+</div>
+<div class="card card-pad">
+<div class="icon-tile">
+        📤
+       </div>
+<h3>
+        Export and storage
+       </h3>
+<p>
+        Save a demo result in the browser and download a CSV file.
+       </p>
+</div>
+</div>
+</div>
+</section>
+<section class="section compact">
+<div class="container">
+<div class="callout">
+<div>
+<div class="eyebrow goldtext">
+        YOUR NEXT PRACTICAL
+       </div>
+<h2>
+        Build it locally. Publish it globally.
+       </h2>
+<p>
+        Learn how code on a Windows computer becomes a public website using Netlify.
+       </p>
+</div>
+<a class="btn gold" href="cloud-lab.html">
+       Explore the cloud lab →
+      </a>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="brand" style="margin-bottom:19px">
+<span class="mark">
+        AU
+       </span>
+<span>
+<strong>
+         ALPHA UNIVERSITY
+        </strong>
+<small>
+         Burao · Somaliland
+        </small>
+</span>
+</div>
+<p>
+       A practical educational website demonstrating how students can create, publish, and interact with a multi-page academic website using free cloud hosting.
+      </p>
+<span class="tag" style="background:#204e5d;color:#d9f5f2">
+       Student-built demonstration
+      </span>
+</div>
+<div>
+<h4>
+       Explore
+      </h4>
+<a href="about.html">
+       About the project
+      </a>
+<a href="academics.html">
+       Academic programs
+      </a>
+<a href="admissions.html">
+       Admissions practice
+      </a>
+<a href="contact.html">
+       Contact demonstration
+      </a>
+</div>
+<div>
+<h4>
+       Practical Labs
+      </h4>
+<a href="student-portal.html">
+       Grade calculator
+      </a>
+<a href="cloud-lab.html">
+       Cloud lab simulator
+      </a>
+<a href="cloud-lab.html#storage">
+       Browser storage practice
+      </a>
+<a href="https://www.netlify.com/" rel="noopener noreferrer" target="_blank">
+       Netlify hosting ↗
+      </a>
+</div>
+<div>
+<h4>
+       Learning resources
+      </h4>
+<p>
+       Semester 8 · Cloud Computing
+       <br/>
+       Chapter 4 · Hosting a Simple Website in the Cloud
+      </p>
+<p>
+       For authentic university updates, consult the institution directly rather than using this demonstration.
+      </p>
+</div>
+</div>
+<div class="foot-bottom">
+<span>
+      ©
+      <span data-year="">
+</span>
+      Alpha University Burao · Academic classroom demo. Not an official university website.
+     </span>
+<span>HTML + CSS + JavaScript · Ready for Netlify</span>
+</div>
+</div>
+</footer>
+</body>
+</html>

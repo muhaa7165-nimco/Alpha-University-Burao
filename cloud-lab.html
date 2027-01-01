@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Student lab for cloud architecture, simulated resource monitoring and browser storage." name="description"/>
+<meta content="#102c42" name="theme-color"/>
+<title>
+   Cloud Lab | Alpha University Burao — Cloud Lab Demo
+  </title>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="assets/style.css" rel="stylesheet"/>
+<script defer="" src="assets/app.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main">
+   Skip to main content
+  </a>
+<div class="topline">
+<div class="container">
+<span>ALPHA UNIVERSITY BURAO • DIGITAL CAMPUS V2</span>
+<span>
+     ACADEMIC DEMONSTRATION · NOT THE OFFICIAL ADMISSIONS SYSTEM
+    </span>
+</div>
+</div>
+<div class="navwrap">
+<nav aria-label="Main navigation" class="navbar container">
+<a class="brand" href="index.html">
+<span class="mark">
+      AU
+     </span>
+<span>
+<strong>
+       ALPHA UNIVERSITY
+      </strong>
+<small>
+       Burao · Somaliland
+      </small>
+</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" id="menu-toggle">
+     ☰
+    </button>
+<div class="links" id="nav-links">
+<a href="index.html">
+      Home
+     </a>
+<a href="about.html">
+      About
+     </a>
+<a href="academics.html">
+      Academics
+     </a>
+<a href="admissions.html">
+      Admissions
+     </a>
+<a href="student-portal.html">
+      Student Portal
+     </a>
+<a aria-current="page" class="active" href="cloud-lab.html">
+      Cloud Lab
+     </a>
+<a href="contact.html">
+      Contact
+     </a>
+<a href="student-tools.html">Student Tools</a><a class="btn sm" href="admissions.html">
+      Apply · Demo ↗
+     </a>
+</div>
+<button aria-label="Toggle color theme" class="theme-toggle" id="theme-toggle" type="button">◐</button></nav>
+</div>
+<div class="disclaimer">
+<div class="container"><strong>CLASSROOM DEMO</strong>   Not an official university website. Use fictional data only.</div>
+</div>
+<main id="main">
+<section class="pagehero">
+<div class="container">
+<div class="breadcrumb">
+<a href="index.html">
+       Home
+      </a>
+      / Cloud Lab
+     </div>
+<span class="pill invert">
+      Cloud Lab
+     </span>
+<h1>
+      See how an online website works.
+     </h1>
+<p class="lead">
+      A practical classroom laboratory for understanding website hosting, browser storage, resource monitoring simulation and basic capacity estimation.
+     </p>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="section-head">
+<div>
+<div class="eyebrow">
+        CHAPTER 4 · WEBSITE HOSTING
+       </div>
+<h2>
+        From code to cloud delivery.
+       </h2>
+<p>
+        Netlify hosts the HTML, CSS and JavaScript files. Visitors download those files and interact with the application through their web browsers.
+       </p>
+</div>
+</div>
+<div class="stage-grid">
+<div class="stage">
+<div class="ico">
+        💻
+       </div>
+<strong>
+        Windows 11
+       </strong>
+<small>
+        Edit HTML in Notepad++
+       </small>
+</div>
+<div class="stage">
+<div class="ico">
+        📁
+       </div>
+<strong>
+        Website files
+       </strong>
+<small>
+        HTML · CSS · JavaScript
+       </small>
+</div>
+<div class="stage">
+<div class="ico">
+        ☁️
+       </div>
+<strong>
+        Netlify hosting
+       </strong>
+<small>
+        Deploy files online
+       </small>
+</div>
+<div class="stage">
+<div class="ico">
+        🌎
+       </div>
+<strong>
+        Public URL
+       </strong>
+<small>
+        Open on any device
+       </small>
+</div>
+</div>
+<div class="notice mt">
+<strong>
+       Cloud vs browser:
+      </strong>
+      Netlify serves the website files remotely. The input/output calculators on these pages run on each visitor's device. This is a static web app, not a remote database.
+     </div>
+</div>
+</section>
+<section class="section tint">
+<div class="container">
+<div class="section-head">
+<div>
+<div class="eyebrow">
+        INTERACTIVE LAB A
+       </div>
+<h2>
+        Simulated cloud resource monitoring.
+       </h2>
+<p>
+        Click Run Simulation to generate fictional traffic and CPU figures. These are not live Netlify server metrics.
+       </p>
+</div>
+</div>
+<div class="layout-split">
+<div class="card card-pad">
+<div class="resultgrid">
+<div class="metric">
+<strong id="sim-users">
+          —
+         </strong>
+<span>
+          Demo users
+         </span>
+</div>
+<div class="metric">
+<strong id="sim-cpu">
+          —
+         </strong>
+<span>
+          Demo CPU load
+         </span>
+</div>
+<div class="metric">
+<strong id="sim-latency">
+          —
+         </strong>
+<span>
+          Demo response time
+         </span>
+</div>
+</div>
+<div aria-label="Simulated resource chart" class="chart" id="monitor-bars">
+</div><div class="chart-area"><h3>Animated CPU history</h3><svg aria-label="Simulated CPU history, percentage" id="cpu-history" role="img" viewbox="0 0 520 170"></svg><p class="small">Last 12 simulated observations • scale 0–100%</p></div>
+<div class="form-grid"><div class="field"><label for="traffic-mode">Traffic profile</label><select id="traffic-mode" name="traffic-mode" required=""><option>Normal</option><option>Peak</option><option>Quiet</option></select></div><div class="field"><label for="sim-demand">Base visitors</label><input id="sim-demand" max="10000" min="1" name="sim-demand" required="" step="1" type="number" value="120"/></div></div><div class="actions">
+<button class="btn" id="run-monitor" type="button">
+         ↻ Run new simulation
+        </button><button aria-pressed="false" class="btn ghost" id="auto-monitor" type="button">Start live simulation</button>
+</div>
+<div class="notice" id="sim-status" role="status">
+        Simulated monitoring only.
+       </div>
+</div>
+<div class="card card-pad">
+<div class="icon-tile">
+        📡
+       </div>
+<h3>
+        Why monitoring matters
+       </h3>
+<p>
+        A real cloud application may monitor server CPU, response time, error rates and user demand. These numbers help engineers respond to performance problems.
+       </p>
+<ul class="features-list">
+<li>
+         High CPU load may signal insufficient capacity
+        </li>
+<li>
+         High latency means visitors wait longer
+        </li>
+<li>
+         Alerts help operators investigate problems
+        </li>
+<li>
+         Real production monitoring requires server-side tools
+        </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="storage">
+<div class="container">
+<div class="section-head">
+<div>
+<div class="eyebrow">
+        INTERACTIVE LAB B
+       </div>
+<h2>
+        Practice saving files in a browser.
+       </h2>
+<p>
+        Create short demonstration notes and see them persist after refreshing this browser. This illustrates local storage—not actual shared cloud storage.
+       </p>
+</div>
+</div>
+<div class="layout-split">
+<div class="form-panel">
+<h3>
+        Create a virtual study note
+       </h3>
+<form class="form-grid" id="cloud-file-form">
+<div class="field full">
+<label for="cloud-file-name">
+          File name
+         </label>
+<input id="cloud-file-name" maxlength="40" placeholder="Cloud-notes.txt" required=""/>
+</div>
+<div class="field full">
+<label for="cloud-file-text">
+          File contents (fictional only)
+         </label>
+<textarea id="cloud-file-text" maxlength="1200" placeholder="Today we learned how Netlify hosts a website..." required=""></textarea>
+</div>
+<div class="field full">
+<button class="btn" type="submit">
+          Save note on this device →
+         </button>
+</div>
+</form>
+</div>
+<div class="card card-pad">
+<h3>
+        Saved browser notes
+        <span class="tag" id="file-count">
+         0
+        </span>
+</h3>
+<div aria-live="polite" id="files-list">
+</div>
+<button class="btn ghost sm mt" id="clear-files" type="button">
+        Clear demo notes
+       </button>
+<p class="small mt">
+        These notes do not travel to other devices. For genuine shared cloud storage, a separate storage service and secure backend would be required.
+       </p>
+</div>
+</div>
+</div>
+</section>
+<section class="section tint">
+<div class="container">
+<div class="section-head">
+<div>
+<div class="eyebrow">
+        INTERACTIVE LAB C
+       </div>
+<h2>
+        Estimate hypothetical server capacity.
+       </h2>
+</div>
+</div>
+<div class="layout-split">
+<div class="card card-pad">
+<div class="form-grid">
+<div class="field">
+<label for="visitors">
+          Expected simultaneous visitors
+         </label>
+<input id="visitors" min="1" type="number" value="450"/>
+</div>
+<div class="field">
+<label for="per-server">
+          Assumed visitors per server
+         </label>
+<input id="per-server" min="1" type="number" value="120"/>
+</div>
+</div>
+<div class="actions">
+<button class="btn" id="calc-capacity" type="button">
+         Calculate example capacity
+        </button>
+</div>
+<div aria-live="polite" class="notice" id="capacity-answer">
+        Enter values and click Calculate.
+       </div><div class="form-grid mt"><div class="field"><label for="page-size">Average page size (MB)</label><input id="page-size" max="100" min="0.1" name="page-size" required="" step="0.1" type="number" value="2"/></div><div class="field"><label for="monthly-visits">Monthly page views</label><input id="monthly-visits" max="100000000" min="1" name="monthly-visits" required="" step="1" type="number" value="10000"/></div></div><button class="btn ghost mt" id="calc-bandwidth" type="button">Estimate transfer</button><p class="notice mt" id="bandwidth-answer" role="status">Enter hypothetical values.</p>
+</div>
+<div class="card card-pad">
+<div class="icon-tile">
+        🧠
+       </div>
+<h3>
+        What does scaling mean?
+       </h3>
+<p>
+        When demand increases, a cloud system may need more resources. This calculator demonstrates the simple idea of dividing a workload across servers.
+       </p>
+<p>
+<strong>
+         Real systems:
+        </strong>
+        Capacity depends on application performance, database behavior, networking, caching and other technical factors.
+       </p>
+</div>
+</div>
+</div>
+</section>
+<section class="section compact"><div class="container split"><figure class="feature-photo"><img alt="Illustration of a cloud resource dashboard" loading="lazy" src="assets/images/cloud.jpg"/><figcaption>Concept illustration • classroom project</figcaption></figure><div><h2>Understand the numbers.</h2><p>Simulated demand is not real Netlify monitoring. Engineers use actual telemetry, benchmarks and logs in production.</p></div></div></section><section class="section compact">
+<div class="container">
+<div class="callout">
+<div>
+<div class="eyebrow goldtext">
+        YOUR NEXT PRACTICAL
+       </div>
+<h2>
+        Build it locally. Publish it globally.
+       </h2>
+<p>
+        Learn how code on a Windows computer becomes a public website using Netlify.
+       </p>
+</div>
+<a class="btn gold" href="cloud-lab.html">
+       Explore the cloud lab →
+      </a>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="brand" style="margin-bottom:19px">
+<span class="mark">
+        AU
+       </span>
+<span>
+<strong>
+         ALPHA UNIVERSITY
+        </strong>
+<small>
+         Burao · Somaliland
+        </small>
+</span>
+</div>
+<p>
+       A practical educational website demonstrating how students can create, publish, and interact with a multi-page academic website using free cloud hosting.
+      </p>
+<span class="tag" style="background:#204e5d;color:#d9f5f2">
+       Student-built demonstration
+      </span>
+</div>
+<div>
+<h4>
+       Explore
+      </h4>
+<a href="about.html">
+       About the project
+      </a>
+<a href="academics.html">
+       Academic programs
+      </a>
+<a href="admissions.html">
+       Admissions practice
+      </a>
+<a href="contact.html">
+       Contact demonstration
+      </a>
+</div>
+<div>
+<h4>
+       Practical Labs
+      </h4>
+<a href="student-portal.html">
+       Grade calculator
+      </a>
+<a href="cloud-lab.html">
+       Cloud lab simulator
+      </a>
+<a href="cloud-lab.html#storage">
+       Browser storage practice
+      </a>
+<a href="https://www.netlify.com/" rel="noopener noreferrer" target="_blank">
+       Netlify hosting ↗
+      </a>
+</div>
+<div>
+<h4>
+       Learning resources
+      </h4>
+<p>
+       Semester 8 · Cloud Computing
+       <br/>
+       Chapter 4 · Hosting a Simple Website in the Cloud
+      </p>
+<p>
+       For authentic university updates, consult the institution directly rather than using this demonstration.
+      </p>
+</div>
+</div>
+<div class="foot-bottom">
+<span>
+      ©
+      <span data-year="">
+</span>
+      Alpha University Burao · Academic classroom demo. Not an official university website.
+     </span>
+<span>HTML + CSS + JavaScript · Ready for Netlify</span>
+</div>
+</div>
+</footer>
+</body>
+</html>
